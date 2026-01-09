@@ -1,4 +1,4 @@
-void strncpy_(char* dest, const char* src, int size)
+void strlcpy_(char* dest, const char* src, int size)
 {
 
     if ( (dest == NULL) || (src == NULL) || (size == 0) )
@@ -37,7 +37,7 @@ int main()
     char s[] = "hello";
     char b[sizeof(s)/sizeof(char)];
     
-    strncpy_(b,s,sizeof(s));
+    strlcpy_(b,s,sizeof(s));
     
     for (char item : b)
     {
